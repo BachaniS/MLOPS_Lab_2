@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+.env
+
+# Airflow
+logs/
+working_data/
+
+# Model artifacts
+model/
+**/model/
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
